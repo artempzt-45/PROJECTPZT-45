@@ -1,0 +1,21 @@
+/*
+Theme Name: Медиа-Полка
+Theme URI: http://localhost/mediapolka
+Description: Дочерняя тема Hello Elementor для учебного проекта «Медиа-Полка».
+Author: Артём Бысов
+Template: hello-elementor
+Version: 1.0.0
+Text Domain: media-polka
+*/
+
+.mp-main {
+	min-height: 60vh;
+}
+
+.elementor-page .mp-main > .elementor {
+	width: 100%;
+}
+
+.mp-main .elementor-section-wrap > .elementor-section:first-child {
+	margin-top: 0;
+}
